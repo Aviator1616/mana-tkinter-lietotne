@@ -11,7 +11,7 @@ Pygame projekta spēles pirmkods sastāv no pygame pamata funkcijām.
 ## Kā palaist?
 - **Nokopēt šīs repozitorijas HTTPS saiti**
 - **Atvērt VSCode**
-- - **Terminālī uzinstalē
+- **Terminālī uzinstalē
 bibliotēku ar komandu: python -m pip install pygame**
 - **Nospiest  Ctrl+Shift+p**
 - **Ierakstīt Git Clone**
