@@ -4,10 +4,11 @@ Pygame projekta spēles pirmkods sastāv no pygame pamata funkcijām.
 ## Autors un variants
 - **Autors: Valters Volframs**
 ## Plānotie uzlabojumi
-- TODO: Ievietot spēlētāja sprite
+- Skaņas efekti
+- Rekordu sistēma (saglabā labāko rezultātu)
 ## Licence
-- TODO: 2 teikumos pamato licences izvēli kāpēc savam projektam izvēlējies tieši šo licenci (ko citi ar tavu kodu drīkst darīt).
-
+- Apache license 2.0
+- 
 ## Kā palaist?
 - **Nokopēt šīs repozitorijas HTTPS saiti**
 - **Atvērt VSCode**
