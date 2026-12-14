@@ -7,8 +7,7 @@ Pygame projekta spēles pirmkods sastāv no pygame pamata funkcijām.
 - Skaņas efekti
 - Rekordu sistēma (saglabā labāko rezultātu)
 ## Licence
-- Apache license 2.0
-- 
+- MIT licence
 ## Kā palaist?
 - **Nokopēt šīs repozitorijas HTTPS saiti**
 - **Atvērt VSCode**
