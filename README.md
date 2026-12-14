@@ -9,10 +9,10 @@ Pygame projekta spēles pirmkods sastāv no pygame pamata funkcijām.
 ## Licence
 - MIT licence
 ## Kā palaist?
-- **Terminālī uzinstalē
-bibliotēku ar komandu: python -m pip install pygame**
 - **Nokopēt šīs repozitorijas HTTPS saiti**
 - **Atvērt VSCode**
+- - **Terminālī uzinstalē
+bibliotēku ar komandu: python -m pip install pygame**
 - **Nospiest  Ctrl+Shift+p**
 - **Ierakstīt Git Clone**
 - **Iekopēt HTTPS saiti un izvēlēties vietu, kur galbāt repozitoriju**
