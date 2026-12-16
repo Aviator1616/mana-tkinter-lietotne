@@ -16,6 +16,8 @@ blue = (50, 150, 255)
 white = (255, 255, 255)
 yellow = (255, 220, 0)
 red = (255, 50, 50)
+green = (0, 255, 0)
+purple = (150, 0, 255)
 
 # Lidmasina
 plane = pygame.Rect(320, 450, 60, 60)
