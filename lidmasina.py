@@ -36,6 +36,7 @@ enemy = pygame.Rect(
 score = 0
 speed = 4
 game = True
+game_over = False
 bonus = 0
 
 while game:
@@ -45,6 +46,7 @@ while game:
     for event in pygame.event.get():
         if event.type == pygame.QUIT:
             game = False
+    if not game_over:
 
     # Vadiba
     keys = pygame.key.get_pressed()
@@ -91,7 +93,8 @@ if coin.y > 600:
 
     # Sadursme ar skersli
     if plane.colliderect(enemy):
-        game = False
+        game_over = True
+        
 
     # Fons
     screen.fill(blue)
@@ -123,7 +126,19 @@ if coin.y > 600:
         "Points: " + str(score), True, white
     )
     screen.blit(text, (20, 20))
+    if game_over:
+    screen.fill((20, 20, 40))
 
+    title = big_font.render("GAME OVER!", True, red)
+    screen.blit(title, (210, 220))
+
+    retry = font.render("Press R to RETRY", True, white)
+    screen.blit(retry, (230, 320))
+
+    points = font.render(
+        "Your score: " + str(score), True, yellow
+    )
+    screen.blit(points, (250, 380))
     pygame.display.update()
 
 pygame.quit()
