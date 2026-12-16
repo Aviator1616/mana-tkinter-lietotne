@@ -11,6 +11,7 @@ clock = pygame.time.Clock()
 font = pygame.font.SysFont(None, 40)
 big_font = pygame.font.SysFont(None, 75)
 
+
 # Krasas
 blue = (50, 150, 255)
 white = (255, 255, 255)
@@ -21,6 +22,7 @@ purple = (150, 0, 255)
 
 # Lidmasina
 plane = pygame.Rect(320, 450, 60, 60)
+
 
 # Zvaigzne un moneta
 star = pygame.Rect(random.randint(20, 650), 0, 25, 25)
@@ -34,6 +36,7 @@ bonus = 0
 speed = 4
 game = True
 game_over = False
+
 
 while game:
 
@@ -168,6 +171,7 @@ while game:
 
         points = font.render("Points: " + str(score), True, yellow)
         screen.blit(points, (250, 380))
+
 
     pygame.display.update()
 
