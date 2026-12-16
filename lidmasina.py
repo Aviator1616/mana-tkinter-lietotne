@@ -45,7 +45,20 @@ while game:
 
     for event in pygame.event.get():
         if event.type == pygame.QUIT:
-            game = False
+            if event.type == pygame.KEYDOWN:
+    if game_over and event.key == pygame.K_r:
+        score = 0
+        lives = 3
+        speed = 4
+
+        plane.x = 320
+        plane.y = 450
+
+        star.y = 0
+        enemy.y = -200
+        coin.y = -300
+
+        game_over = False
     if not game_over:
 
     # Vadiba
