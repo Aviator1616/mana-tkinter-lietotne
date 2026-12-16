@@ -113,6 +113,7 @@ if coin.y > 600:
     pygame.draw.circle(
         screen, yellow, star.center, 15
     )
+    pygame.draw.circle(screen, (255, 180, 0), coin.center, 15)
 
     # Skerslis
     pygame.draw.rect(screen, (80, 80, 80), enemy)
