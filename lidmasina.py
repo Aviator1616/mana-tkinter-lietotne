@@ -84,6 +84,10 @@ if coin.y > 600:
         score += 1
         star.y = 0
         star.x = random.randint(20, 650)
+    if plane.colliderect(coin):
+        score += 5
+        coin.y = -100
+        coin.x = random.randint(20, 650)
 
     # Sadursme ar skersli
     if plane.colliderect(enemy):
