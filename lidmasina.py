@@ -26,6 +26,7 @@ plane = pygame.Rect(320, 450, 60, 60)
 star = pygame.Rect(
     random.randint(20, 650), 0, 25, 25
 )
+coin = pygame.Rect(random.randint(20, 650), -300, 30, 30)
 
 # Skerslis
 enemy = pygame.Rect(
@@ -61,6 +62,11 @@ while game:
 
     # Zvaigznes kustiba
     star.y += speed
+    coin.y += speed + 2
+
+if coin.y > 600:
+    coin.y = -100
+    coin.x = random.randint(20, 650)
 
     if star.y > 600:
         star.y = 0
