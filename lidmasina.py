@@ -35,6 +35,7 @@ enemy = pygame.Rect(
 score = 0
 speed = 4
 game = True
+bonus = 0
 
 while game:
 
